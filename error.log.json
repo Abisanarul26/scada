@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2026-02-16T05:24:00.729Z",
+    "userId": "guest@example.com",
+    "userName": "Guest Viewer",
+    "userRole": "viewer",
+    "actionType": "LOGIN_FAILURE",
+    "details": {
+      "error": "Invalid credentials. Please review your email and password.",
+      "attemptedEmail": "admin@av.lk"
+    },
+    "pageUrl": "/login",
+    "clientInfo": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+    }
+  }
+]

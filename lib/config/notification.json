@@ -1,0 +1,10 @@
+{
+    "smtp": {
+        "host": "",
+        "port": 587,
+        "user": "",
+        "pass": "",
+        "secure": false
+    },
+    "recipients": []
+}
